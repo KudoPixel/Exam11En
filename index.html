@@ -1,0 +1,645 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>حل تمرینات انگلیسی صنف یازدهم - طراحی علی سینا رضایی</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Vazirmatn:wght@300;400;700;900&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        persian: ['Vazirmatn', 'sans-serif'],
+                    },
+                    colors: {
+                        primary: '#3b82f6', // Blue-500
+                        secondary: '#10b981', // Emerald-500
+                        dark: '#1e293b', // Slate-800
+                        paper: '#f8fafc', // Slate-50
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background-color: #f1f5f9;
+        }
+        .english-text {
+            direction: ltr;
+            font-family: 'Inter', sans-serif;
+        }
+        .answer-badge {
+            background-color: #d1fae5;
+            color: #047857;
+            padding: 0.1rem 0.4rem;
+            border-radius: 0.25rem;
+            font-weight: 700;
+            border: 1px solid #6ee7b7;
+            transition: all 0.2s;
+        }
+        .answer-badge:hover {
+            background-color: #10b981;
+            color: white;
+        }
+        .card {
+            background: white;
+            border-radius: 1rem;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+            border-top: 4px solid #3b82f6;
+            margin-bottom: 2rem;
+            overflow: hidden;
+        }
+        .card-header {
+            background-color: #eff6ff;
+            padding: 1rem 1.5rem;
+            border-bottom: 1px solid #e2e8f0;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+        .sidebar-link {
+            display: block;
+            padding: 0.75rem 1rem;
+            border-radius: 0.5rem;
+            color: #475569;
+            transition: all 0.2s;
+        }
+        .sidebar-link:hover, .sidebar-link.active {
+            background-color: #e0f2fe;
+            color: #0284c7;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body class="font-persian text-gray-800 antialiased">
+
+    <!-- Navbar for Mobile -->
+    <nav class="lg:hidden bg-blue-900 text-white p-4 sticky top-0 z-50 shadow-md flex justify-between items-center">
+        <span class="font-bold text-lg">Grade 11 English</span>
+        <span class="text-sm opacity-80">Design: Ali Sina Rezai</span>
+    </nav>
+
+    <div class="flex min-h-screen">
+        
+        <!-- Sidebar Navigation (Desktop) -->
+        <aside class="hidden lg:block w-72 bg-white h-screen sticky top-0 overflow-y-auto border-l border-gray-200 shadow-lg z-40">
+            <div class="p-6 bg-blue-900 text-white">
+                <h1 class="text-2xl font-black mb-1">English Grade 11</h1>
+                <p class="text-blue-200 text-sm">Exam Preparation Kit</p>
+                <div class="mt-4 pt-4 border-t border-blue-700 text-xs text-blue-300">
+                    طراحی و توسعه:<br>
+                    <strong class="text-white text-base">علی سینا رضایی</strong>
+                </div>
+            </div>
+            <nav class="p-4 space-y-1">
+                <a href="#page-2" class="sidebar-link">صفحه ۲: کلمات و جای‌خالی</a>
+                <a href="#page-3" class="sidebar-link">صفحه ۳: شرطی‌ها و مترادف</a>
+                <a href="#page-4" class="sidebar-link">صفحه ۴: ادامه و چهارگزینه‌ای</a>
+                <a href="#page-5" class="sidebar-link">صفحه ۵: سوال سازی و حروف اضافه</a>
+                <a href="#page-6" class="sidebar-link">صفحه ۶: درک مطلب و مترادف</a>
+                <a href="#page-7" class="sidebar-link">صفحه ۷: جغرافیا و مجهول</a>
+                <a href="#page-8" class="sidebar-link">صفحه ۸: معلوم کردن و لغات</a>
+                <a href="#page-9" class="sidebar-link">صفحه ۹: وصل کردنی و نقل قول</a>
+                <a href="#page-10" class="sidebar-link">صفحه ۱۰: جملات شرطی</a>
+                <a href="#page-11" class="sidebar-link">صفحه ۱۱: ترجمه و مترادف</a>
+                <a href="#page-12" class="sidebar-link">صفحه ۱۲: عبارات وصفی</a>
+                <a href="#page-13" class="sidebar-link">صفحه ۱۳: افعال و معنی کلمات</a>
+                <a href="#page-14" class="sidebar-link">صفحه ۱۴: ساختار جملات</a>
+                <a href="#page-15" class="sidebar-link">صفحه ۱۵: ترجمه و نقل قول</a>
+                <a href="#page-16" class="sidebar-link">صفحه ۱۶: گرامر نهایی</a>
+            </nav>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="flex-1 p-4 md:p-8 lg:p-12 max-w-5xl mx-auto">
+            
+            <!-- Hero Section -->
+            <div class="bg-gradient-to-l from-blue-600 to-indigo-700 rounded-2xl p-8 mb-10 text-white shadow-xl relative overflow-hidden">
+                <div class="absolute top-0 right-0 w-32 h-32 bg-white opacity-10 rounded-full -mr-10 -mt-10"></div>
+                <div class="absolute bottom-0 left-0 w-24 h-24 bg-yellow-400 opacity-20 rounded-full -ml-5 -mb-5"></div>
+                <h1 class="text-3xl md:text-4xl font-bold mb-4 relative z-10">حل‌المسائل کامل انگلیسی صنف یازدهم</h1>
+                <p class="text-lg text-blue-100 relative z-10 mb-6">شامل پاسخ تمامی تمرینات، گرامرها و ترجمه‌ها برای آمادگی امتحانات</p>
+                <div class="inline-flex items-center bg-white/20 backdrop-blur-sm px-4 py-2 rounded-full border border-white/30">
+                    <svg class="w-5 h-5 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15.232 5.232l3.536 3.536m-2.036-5.036a2.5 2.5 0 113.536 3.536L6.5 21.036H3v-3.572L16.732 3.732z"></path></svg>
+                    <span>طراحی اختصاصی: <span class="font-bold text-yellow-300">علی سینا رضایی</span></span>
+                </div>
+            </div>
+
+            <!-- Page 2 -->
+            <section id="page-2" class="scroll-mt-24">
+                <div class="card">
+                    <div class="card-header">
+                        <h2 class="text-xl font-bold text-blue-800">Page 2: Word Power</h2>
+                        <span class="bg-blue-100 text-blue-800 text-xs px-2 py-1 rounded-full font-mono">Vocab</span>
+                    </div>
+                    <div class="p-6 english-text space-y-8">
+                        <div>
+                            <h3 class="text-lg font-semibold text-gray-700 mb-3 border-b pb-2">Choose the suitable word (Synonyms)</h3>
+                            <ul class="space-y-3">
+                                <li>1. Large group of soldiers → <span class="answer-badge">Brigade</span></li>
+                                <li>2. Grow agricultural products → <span class="answer-badge">Develop</span></li>
+                                <li>3. Solve a problem → <span class="answer-badge">Deal with</span></li>
+                                <li>4. Lives end → <span class="answer-badge">Death</span></li>
+                                <li>5. Test chemical substances → <span class="answer-badge">Experiment</span></li>
+                                <li>6. Devices → <span class="answer-badge">Appliances</span></li>
+                                <li>7. Very warm → <span class="answer-badge">Extremely</span></li>
+                                <li>8. Energetic → <span class="answer-badge">Active</span></li>
+                                <li>9. Catch the robber → <span class="answer-badge">Trap</span></li>
+                                <li>10. Beside → <span class="answer-badge">In addition</span></li>
+                                <li>11. Come out of the pot → <span class="answer-badge">Spill</span></li>
+                                <li>12. Operative → <span class="answer-badge">Operator</span></li>
+                                <li>13. Save from danger → <span class="answer-badge">Rescue</span></li>
+                                <li>14. Pass evenings outside → <span class="answer-badge">Out in the open</span></li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h3 class="text-lg font-semibold text-gray-700 mb-3 border-b pb-2">Fill in the blanks</h3>
+                            <div class="grid md:grid-cols-2 gap-4 text-sm">
+                                <p>1. Firemen often <span class="answer-badge">rescue</span> people.</p>
+                                <p>2. These books <span class="answer-badge">deal with</span> subjects.</p>
+                                <p>3. Firemen <span class="answer-badge">put out</span> fires.</p>
+                                <p>4. If you <span class="answer-badge">spill</span> milk...</p>
+                                <p>5. We are going to <span class="answer-badge">tour</span> cities.</p>
+                                <p>6. What is his <span class="answer-badge">rank</span>?</p>
+                                <p>7. Ask the <span class="answer-badge">operator</span> to connect.</p>
+                                <p>8. Keep engines in <span class="answer-badge">fire station</span>.</p>
+                                <p>9. The <span class="answer-badge">preposition</span> is 'in'.</p>
+                                <p>10. We mix <span class="answer-badge">chemicals</span>.</p>
+                                <p>11. The <span class="answer-badge">minimum</span> age.</p>
+                                <p>12. It happened <span class="answer-badge">accidentally</span>.</p>
+                                <p>13. Best place is <span class="answer-badge">out in the open</span>.</p>
+                                <p>14. Took an <span class="answer-badge">extremely</span> long time.</p>
+                                <p>15. Training at the <span class="answer-badge">fire station</span>.</p>
+                                <p>16. We have to <span class="answer-badge">obtain</span> high score.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Page 3 -->
+            <section id="page-3" class="scroll-mt-24">
+                <div class="card border-t-emerald-500">
+                    <div class="card-header bg-emerald-50">
+                        <h2 class="text-xl font-bold text-emerald-800">Page 3: Conditionals & Synonyms</h2>
+                        <span class="bg-emerald-100 text-emerald-800 text-xs px-2 py-1 rounded-full font-mono">Grammar</span>
+                    </div>
+                    <div class="p-6 english-text space-y-6">
+                        <div>
+                            <h3 class="font-bold text-gray-700 mb-2">Complete the sentences (Real Conditionals)</h3>
+                            <ul class="list-disc list-inside text-gray-600 space-y-2">
+                                <li>If the radio is too loud, <span class="answer-badge">I will turn it down.</span></li>
+                                <li>If you are under 17, <span class="answer-badge">you cannot vote.</span></li>
+                                <li>If you want to hear the news, <span class="answer-badge">turn on the radio.</span></li>
+                                <li>If you study a little bit more, <span class="answer-badge">you will get high marks.</span></li>
+                                <li>If the weather gets too hot, we <span class="answer-badge">will use the fan.</span></li>
+                            </ul>
+                        </div>
+                        <div class="bg-gray-50 p-4 rounded-lg">
+                            <h3 class="font-bold text-gray-700 mb-3">Synonyms (Match Meanings)</h3>
+                            <div class="grid grid-cols-2 md:grid-cols-3 gap-3 text-sm">
+                                <div>Hard → <span class="answer-badge">Difficult</span></div>
+                                <div>Land masses → <span class="answer-badge">Continent</span></div>
+                                <div>Physical activity → <span class="answer-badge">Exercise</span></div>
+                                <div>Seaboard → <span class="answer-badge">Coast</span></div>
+                                <div>Suited → <span class="answer-badge">Fit</span></div>
+                                <div>Versus → <span class="answer-badge">Against</span></div>
+                                <div>Full of pep → <span class="answer-badge">Keep fit</span></div>
+                                <div>Sugary → <span class="answer-badge">Sweet</span></div>
+                                <div>Auditory → <span class="answer-badge">Hearing</span></div>
+                                <div>Cigarette → <span class="answer-badge">Smoke</span></div>
+                                <div>Same as → <span class="answer-badge">Look like</span></div>
+                                <div>Easy → <span class="answer-badge">Simple</span></div>
+                                <div>Safeguard → <span class="answer-badge">Precaution</span></div>
+                                <div>Vision → <span class="answer-badge">Sight</span></div>
+                                <div>Vibration → <span class="answer-badge">Shock</span></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Page 4 -->
+            <section id="page-4" class="scroll-mt-24">
+                <div class="card">
+                    <div class="card-header">
+                        <h2 class="text-xl font-bold text-blue-800">Page 4: Multiple Choice & Blanks</h2>
+                    </div>
+                    <div class="p-6 english-text">
+                        <div class="mb-6">
+                            <h3 class="font-bold text-gray-700 mb-2">Fill in the blanks</h3>
+                            <p class="leading-loose text-gray-600">
+                                1. Problem was <span class="answer-badge">difficult</span>. 2. Test was <span class="answer-badge">simple</span>. 3. Tool is <span class="answer-badge">sharp</span>. 4. If you <span class="answer-badge">smoke</span>. 5. Easy to <span class="answer-badge">catch</span> colds. 6. Ali <span class="answer-badge">looks like</span> his brother. 7. <span class="answer-badge">Scald</span> yourself. 8. Factory makes <span class="answer-badge">sweets</span>. 9. Eat a lot of <span class="answer-badge">sweets</span>. 10. Take <span class="answer-badge">precautions</span>. 11. Electric <span class="answer-badge">shocks</span>. 12. See the <span class="answer-badge">accident</span>. 13. Completely <span class="answer-badge">out of</span> date. 14. <span class="answer-badge">Care for</span> them.
+                            </p>
+                        </div>
+                        <div>
+                            <h3 class="font-bold text-gray-700 mb-2">Multiple Choice</h3>
+                            <ol class="list-decimal list-inside space-y-1 text-sm text-gray-700 columns-1 md:columns-2">
+                                <li><span class="answer-badge">Electricity</span> is a danger.</li>
+                                <li><span class="answer-badge">Poisoning</span> is a danger.</li>
+                                <li><span class="answer-badge">Suffocation</span> may happen.</li>
+                                <li><span class="answer-badge">Falling off ladder</span>.</li>
+                                <li>Dangers from <span class="answer-badge">smoke</span>.</li>
+                                <li>Patients who <span class="answer-badge">eat too much</span>.</li>
+                                <li>Necessary to <span class="answer-badge">keep fit</span>.</li>
+                                <li><span class="answer-badge">Keeping fit</span> is necessity.</li>
+                                <li><span class="answer-badge">Eating too much</span> not good.</li>
+                                <li><span class="answer-badge">Fighting fires</span> is service.</li>
+                                <li>Don't <span class="answer-badge">put sharp things in mouth</span>.</li>
+                                <li><span class="answer-badge">Experimenting</span> is effective.</li>
+                                <li><span class="answer-badge">Playing tennis</span> is fun.</li>
+                                <li><span class="answer-badge">Using tools carelessly</span>.</li>
+                                <li><span class="answer-badge">Learning English</span> is necessary.</li>
+                            </ol>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Page 5 -->
+            <section id="page-5" class="scroll-mt-24">
+                <div class="card border-t-purple-500">
+                    <div class="card-header bg-purple-50">
+                        <h2 class="text-xl font-bold text-purple-800">Page 5: Gerunds & Prepositions</h2>
+                    </div>
+                    <div class="p-6 english-text grid md:grid-cols-2 gap-8">
+                        <div>
+                            <h3 class="font-bold text-purple-700 mb-2">Prepositions</h3>
+                            <ul class="space-y-2 text-sm">
+                                <li>Fall <span class="answer-badge">off</span> things</li>
+                                <li>Arrived <span class="answer-badge">at</span> the accident</li>
+                                <li>Falling <span class="answer-badge">off</span> the ladder</li>
+                                <li>Thank you <span class="answer-badge">for</span> letter</li>
+                                <li>Tell you <span class="answer-badge">about</span> fire service</li>
+                                <li>Explain <span class="answer-badge">to</span> them</li>
+                                <li>Put out <span class="answer-badge">with</span> water</li>
+                                <li>Bridge <span class="answer-badge">across</span> road</li>
+                                <li>Went <span class="answer-badge">out of</span> house</li>
+                                <li>Passed <span class="answer-badge">by</span> working hard</li>
+                                <li>Books <span class="answer-badge">in</span> bags</li>
+                                <li>Go <span class="answer-badge">by</span> bike</li>
+                                <li>Lot <span class="answer-badge">of</span> accidents</li>
+                                <li>Exercise <span class="answer-badge">on</span> this page</li>
+                                <li>Marks <span class="answer-badge">for</span> answer</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h3 class="font-bold text-purple-700 mb-2">Making Questions</h3>
+                            <ul class="space-y-2 text-sm text-gray-600">
+                                <li>Who does the bus bring?</li>
+                                <li>What does he teach?</li>
+                                <li>What does electricity hurt?</li>
+                                <li>What has he started reading?</li>
+                                <li>What did he do last month?</li>
+                                <li>Who did he write to?</li>
+                                <li>Who teaches English?</li>
+                                <li>Who brings the pupils?</li>
+                                <li>What is man-made?</li>
+                                <li>What can scald you?</li>
+                            </ul>
+                            <div class="mt-4 p-3 bg-purple-100 rounded text-xs">
+                                <strong>Gerund Example:</strong><br>
+                                It is fun to exercise → <span class="answer-badge">Exercising is fun.</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Page 6 -->
+            <section id="page-6" class="scroll-mt-24">
+                <div class="card">
+                    <div class="card-header">
+                        <h2 class="text-xl font-bold text-blue-800">Page 6: Vocabulary Mastery</h2>
+                    </div>
+                    <div class="p-6 english-text">
+                        <h3 class="font-bold text-gray-700 mb-4">Synonyms & Definitions</h3>
+                        <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                            <div class="bg-gray-50 p-3 rounded">Save → <span class="answer-badge">Store</span></div>
+                            <div class="bg-gray-50 p-3 rounded">Big sea → <span class="answer-badge">Ocean</span></div>
+                            <div class="bg-gray-50 p-3 rounded">Acquire → <span class="answer-badge">Gain</span></div>
+                            <div class="bg-gray-50 p-3 rounded">Constantly → <span class="answer-badge">Permanently</span></div>
+                            <div class="bg-gray-50 p-3 rounded">Power → <span class="answer-badge">Energy</span></div>
+                            <div class="bg-gray-50 p-3 rounded">Settlement → <span class="answer-badge">Permanent</span></div>
+                            <div class="bg-gray-50 p-3 rounded">Comfortable → <span class="answer-badge">Convenient</span></div>
+                            <div class="bg-gray-50 p-3 rounded">Calmness → <span class="answer-badge">Success</span></div>
+                            <div class="bg-gray-50 p-3 rounded">Grain → <span class="answer-badge">Cereal</span></div>
+                            <div class="bg-gray-50 p-3 rounded">Prosperity → <span class="answer-badge">Success</span></div>
+                            <div class="bg-gray-50 p-3 rounded">Unprofitable → <span class="answer-badge">Unsuccessful</span></div>
+                            <div class="bg-gray-50 p-3 rounded">Additional → <span class="answer-badge">Extra</span></div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Page 7 -->
+            <section id="page-7" class="scroll-mt-24">
+                <div class="card border-t-amber-500">
+                    <div class="card-header bg-amber-50">
+                        <h2 class="text-xl font-bold text-amber-800">Page 7: Geography & Passive Voice</h2>
+                    </div>
+                    <div class="p-6 english-text space-y-6">
+                        <div>
+                            <h3 class="font-bold text-amber-700 mb-2">Fill in the Blanks</h3>
+                            <p class="text-sm leading-7 text-gray-700">
+                                1. <span class="answer-badge">Antarctica</span> covered with ice. 2. <span class="answer-badge">Arctic Ocean</span> coolest. 3. Afghanistan in <span class="answer-badge">Asia</span>. 4. <span class="answer-badge">English</span> spoken globally. 5. <span class="answer-badge">Turkey</span> between Asia/Europe. 6. <span class="answer-badge">Mediterranean</span> is a sea. 7. <span class="answer-badge">The Arctic</span> at top. 8. <span class="answer-badge">Atlantic</span> between Africa/S.America. 9. <span class="answer-badge">Indian Ocean</span> south east. 10. <span class="answer-badge">North America</span> has Canada/USA.
+                                <br><br>
+                                11. Difficult to <span class="answer-badge">control</span> car. 12. Soldier must <span class="answer-badge">fight</span>. 13. Team <span class="answer-badge">defeat</span> ours. 14. <span class="answer-badge">Occupy</span> office. 15. <span class="answer-badge">Capture</span> enemy. 16. <span class="answer-badge">Furthest</span> up the hill. 17. Stay <span class="answer-badge">beyond</span> age 16. 18. Journey was <span class="answer-badge">successful</span>. 19. Playing <span class="answer-badge">against</span> their team. 20. Not <span class="answer-badge">permanent</span> home. 21. Hotel on <span class="answer-badge">hill</span>. 22. China in <span class="answer-badge">North/East</span>. 23. Join <span class="answer-badge">army</span>. 24. Roman <span class="answer-badge">empire</span>. 25. Show passport at <span class="answer-badge">border</span>.
+                            </p>
+                        </div>
+                        <div class="border-t pt-4">
+                            <h3 class="font-bold text-amber-700 mb-2">Active to Passive</h3>
+                            <ul class="text-sm space-y-1">
+                                <li>Islam <strong>was spread</strong> by Muslims.</li>
+                                <li>The wounded man <strong>was being helped</strong>.</li>
+                                <li>The glass <strong>was broken</strong>.</li>
+                                <li>The train <strong>was stopped</strong>.</li>
+                                <li>The man <strong>was kicked</strong>.</li>
+                                <li>A letter <strong>was written</strong> by me.</li>
+                                <li>The table <strong>is cleared</strong>.</li>
+                                <li>Paragraph <strong>has to be rewritten</strong>.</li>
+                                <li>My car <strong>was repaired</strong>.</li>
+                                <li>Shoes <strong>are made</strong> there.</li>
+                                <li>Bicycles <strong>must not be left</strong>.</li>
+                                <li>House <strong>was built</strong> in 2009.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Page 8 -->
+            <section id="page-8" class="scroll-mt-24">
+                <div class="card">
+                    <div class="card-header">
+                        <h2 class="text-xl font-bold text-blue-800">Page 8: Vocabulary (Eng-Per)</h2>
+                    </div>
+                    <div class="p-6">
+                        <div class="grid grid-cols-2 md:grid-cols-3 gap-4 font-persian text-center">
+                            <div class="bg-blue-50 p-4 rounded-lg shadow-sm hover:shadow-md transition">
+                                <span class="block text-gray-500 text-xs uppercase mb-1">Revealed</span>
+                                <span class="text-lg font-bold text-blue-700">آشکار شده / وحی شده</span>
+                            </div>
+                            <div class="bg-blue-50 p-4 rounded-lg shadow-sm hover:shadow-md transition">
+                                <span class="block text-gray-500 text-xs uppercase mb-1">Angle</span>
+                                <span class="text-lg font-bold text-blue-700">زاویه</span>
+                            </div>
+                            <div class="bg-blue-50 p-4 rounded-lg shadow-sm hover:shadow-md transition">
+                                <span class="block text-gray-500 text-xs uppercase mb-1">Divine</span>
+                                <span class="text-lg font-bold text-blue-700">الهی / آسمانی</span>
+                            </div>
+                            <div class="bg-blue-50 p-4 rounded-lg shadow-sm hover:shadow-md transition">
+                                <span class="block text-gray-500 text-xs uppercase mb-1">Scripture</span>
+                                <span class="text-lg font-bold text-blue-700">کتاب مقدس</span>
+                            </div>
+                            <div class="bg-blue-50 p-4 rounded-lg shadow-sm hover:shadow-md transition">
+                                <span class="block text-gray-500 text-xs uppercase mb-1">Worship</span>
+                                <span class="text-lg font-bold text-blue-700">عبادت / پرستش</span>
+                            </div>
+                            <div class="bg-blue-50 p-4 rounded-lg shadow-sm hover:shadow-md transition">
+                                <span class="block text-gray-500 text-xs uppercase mb-1">Pilgrimage</span>
+                                <span class="text-lg font-bold text-blue-700">سفر زیارتی</span>
+                            </div>
+                            <div class="bg-blue-50 p-4 rounded-lg shadow-sm hover:shadow-md transition">
+                                <span class="block text-gray-500 text-xs uppercase mb-1">Emancipation</span>
+                                <span class="text-lg font-bold text-blue-700">رهایی / آزادی</span>
+                            </div>
+                            <div class="bg-blue-50 p-4 rounded-lg shadow-sm hover:shadow-md transition">
+                                <span class="block text-gray-500 text-xs uppercase mb-1">Encompass</span>
+                                <span class="text-lg font-bold text-blue-700">در بر گرفتن</span>
+                            </div>
+                            <div class="bg-blue-50 p-4 rounded-lg shadow-sm hover:shadow-md transition">
+                                <span class="block text-gray-500 text-xs uppercase mb-1">Vulnerable</span>
+                                <span class="text-lg font-bold text-blue-700">آسیب‌پذیر</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Page 9 -->
+            <section id="page-9" class="scroll-mt-24">
+                <div class="card border-t-rose-500">
+                    <div class="card-header bg-rose-50">
+                        <h2 class="text-xl font-bold text-rose-800">Page 9: Matching & Speech</h2>
+                    </div>
+                    <div class="p-6 english-text">
+                        <div class="grid md:grid-cols-2 gap-6">
+                            <div>
+                                <h3 class="font-bold text-rose-700 mb-2">Word Matching</h3>
+                                <ul class="space-y-1 text-sm">
+                                    <li class="flex justify-between border-b py-1"><span>Surrender</span> <span class="answer-badge">Give up</span></li>
+                                    <li class="flex justify-between border-b py-1"><span>Pleasure</span> <span class="answer-badge">Happiness</span></li>
+                                    <li class="flex justify-between border-b py-1"><span>Decree</span> <span class="answer-badge">Order</span></li>
+                                    <li class="flex justify-between border-b py-1"><span>Tool</span> <span class="answer-badge">Instrument</span></li>
+                                    <li class="flex justify-between border-b py-1"><span>Influence</span> <span class="answer-badge">Pressure</span></li>
+                                    <li class="flex justify-between border-b py-1"><span>Community</span> <span class="answer-badge">Group of people</span></li>
+                                    <li class="flex justify-between border-b py-1"><span>Fugitive</span> <span class="answer-badge">Escapee</span></li>
+                                    <li class="flex justify-between border-b py-1"><span>Obligatory</span> <span class="answer-badge">Required</span></li>
+                                </ul>
+                            </div>
+                            <div>
+                                <h3 class="font-bold text-rose-700 mb-2">Indirect Speech</h3>
+                                <ul class="space-y-3 text-sm">
+                                    <li class="bg-gray-50 p-2 rounded">
+                                        <div class="text-xs text-gray-400">"Will they win gold medals?"</div>
+                                        <div>My captain asked <span class="answer-badge">if they would win</span> gold medals.</div>
+                                    </li>
+                                    <li class="bg-gray-50 p-2 rounded">
+                                        <div class="text-xs text-gray-400">"I am the youngest..."</div>
+                                        <div>He said <span class="answer-badge">he was the youngest</span> person.</div>
+                                    </li>
+                                    <li class="bg-gray-50 p-2 rounded">
+                                        <div class="text-xs text-gray-400">"I have written all..."</div>
+                                        <div>He said <span class="answer-badge">he had written all</span> homework.</div>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Page 10 -->
+            <section id="page-10" class="scroll-mt-24">
+                <div class="card">
+                    <div class="card-header">
+                        <h2 class="text-xl font-bold text-blue-800">Page 10: If Clauses</h2>
+                    </div>
+                    <div class="p-6 english-text">
+                        <div class="overflow-x-auto">
+                            <table class="w-full text-sm text-left">
+                                <thead class="bg-gray-100 text-gray-600 uppercase">
+                                    <tr>
+                                        <th class="px-4 py-2">Condition</th>
+                                        <th class="px-4 py-2">Result</th>
+                                    </tr>
+                                </thead>
+                                <tbody class="divide-y divide-gray-200">
+                                    <tr>
+                                        <td class="px-4 py-3">If I <span class="answer-badge">live</span> in the city</td>
+                                        <td class="px-4 py-3">I <span class="answer-badge">breathe</span> polluted air.</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="px-4 py-3">If I <span class="answer-badge">had</span> a bicycle</td>
+                                        <td class="px-4 py-3">I <span class="answer-badge">would drive</span> to school.</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="px-4 py-3">If I <span class="answer-badge">live</span> far from school</td>
+                                        <td class="px-4 py-3">I <span class="answer-badge">drive</span> every day.</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="px-4 py-3">If we <span class="answer-badge">have</span> a vacation</td>
+                                        <td class="px-4 py-3">we <span class="answer-badge">will have</span> a celebration.</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="px-4 py-3">If it <span class="answer-badge">rains</span></td>
+                                        <td class="px-4 py-3">I <span class="answer-badge">won't feel</span> happy.</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Page 11 -->
+            <section id="page-11" class="scroll-mt-24">
+                <div class="card">
+                    <div class="card-header">
+                        <h2 class="text-xl font-bold text-blue-800">Page 11: English to Persian</h2>
+                    </div>
+                    <div class="p-6">
+                        <div class="grid grid-cols-2 md:grid-cols-4 gap-3 text-sm font-persian">
+                            <div class="p-2 border rounded">Occur <span class="float-left font-bold text-green-600">رخ دادن</span></div>
+                            <div class="p-2 border rounded">Objects <span class="float-left font-bold text-green-600">اشیاء</span></div>
+                            <div class="p-2 border rounded">Wipe <span class="float-left font-bold text-green-600">پاک کردن</span></div>
+                            <div class="p-2 border rounded">Overturn <span class="float-left font-bold text-green-600">چپه شدن</span></div>
+                            <div class="p-2 border rounded">Clip <span class="float-left font-bold text-green-600">گیره</span></div>
+                            <div class="p-2 border rounded">Pot <span class="float-left font-bold text-green-600">دیگ</span></div>
+                            <div class="p-2 border rounded">Pollutant <span class="float-left font-bold text-green-600">آلوده کننده</span></div>
+                            <div class="p-2 border rounded">Continent <span class="float-left font-bold text-green-600">قاره</span></div>
+                            <div class="p-2 border rounded">Cattle <span class="float-left font-bold text-green-600">مالداری</span></div>
+                            <div class="p-2 border rounded">Curtain <span class="float-left font-bold text-green-600">پرده</span></div>
+                            <div class="p-2 border rounded">Emerge <span class="float-left font-bold text-green-600">بیرون آمدن</span></div>
+                            <div class="p-2 border rounded">Experienced <span class="float-left font-bold text-green-600">مجرب</span></div>
+                            <div class="p-2 border rounded">Crawl <span class="float-left font-bold text-green-600">سینه مال رفتن</span></div>
+                            <div class="p-2 border rounded">Pets <span class="float-left font-bold text-green-600">حیوانات خانگی</span></div>
+                            <div class="p-2 border rounded">Kettle <span class="float-left font-bold text-green-600">کتری</span></div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+             <!-- Page 12 -->
+             <section id="page-12" class="scroll-mt-24">
+                <div class="card border-t-indigo-500">
+                    <div class="card-header bg-indigo-50">
+                        <h2 class="text-xl font-bold text-indigo-800">Page 12: Persian to English & Clauses</h2>
+                    </div>
+                    <div class="p-6">
+                        <div class="mb-6">
+                            <h3 class="font-bold text-indigo-700 mb-3 font-persian">ترجمه به انگلیسی</h3>
+                            <div class="grid grid-cols-2 gap-2 font-persian text-sm">
+                                <span>موفقیت: <span class="answer-badge font-sans">Success</span></span>
+                                <span>پادشاهی: <span class="answer-badge font-sans">Kingdom</span></span>
+                                <span>ساحل: <span class="answer-badge font-sans">Coast</span></span>
+                                <span>پیروان: <span class="answer-badge font-sans">Followers</span></span>
+                                <span>رفتار: <span class="answer-badge font-sans">Behavior</span></span>
+                                <span>پناه: <span class="answer-badge font-sans">Shelter</span></span>
+                                <span>سوختگی آب جوش: <span class="answer-badge font-sans">Scald</span></span>
+                                <span>پیشگیری: <span class="answer-badge font-sans">Prevention</span></span>
+                            </div>
+                        </div>
+                        <div class="english-text">
+                            <h3 class="font-bold text-indigo-700 mb-2">Relative Clauses</h3>
+                            <ul class="list-disc list-inside space-y-1 text-sm">
+                                <li>I borrowed that book, <span class="answer-badge">which is very useful</span>, from Tareq.</li>
+                                <li>Time <span class="answer-badge">when</span> Allah's words were written.</li>
+                                <li>The food <span class="answer-badge">that</span> we eat.</li>
+                                <li>This man, <span class="answer-badge">who</span> is standing next to me.</li>
+                                <li>Machine <span class="answer-badge">which</span> is moving.</li>
+                                <li>Part <span class="answer-badge">which</span> we use.</li>
+                                <li>Town <span class="answer-badge">which</span> Muslims captured.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Page 13 to 16 Condensed -->
+            <section id="page-13" class="scroll-mt-24">
+                <div class="card">
+                    <div class="card-header">
+                        <h2 class="text-xl font-bold text-blue-800">Pages 13-16: Advanced Grammar</h2>
+                    </div>
+                    <div class="p-6 english-text space-y-8">
+                        <div>
+                            <h4 class="font-bold text-gray-700 border-l-4 border-blue-500 pl-2 mb-2">Conditionals Review</h4>
+                            <p class="mb-2">If I <span class="answer-badge">live</span> in village... I <span class="answer-badge">would</span> have a motorbike if I <span class="answer-badge">didn't</span> drive... If I <span class="answer-badge">live</span> near school I <span class="answer-badge">will</span> walk... If you <span class="answer-badge">were</span> president what <span class="answer-badge">would</span> you do?</p>
+                        </div>
+                        
+                        <div>
+                            <h4 class="font-bold text-gray-700 border-l-4 border-blue-500 pl-2 mb-2">The Mazar Trip (Verbs)</h4>
+                            <p class="bg-blue-50 p-4 rounded text-sm italic leading-relaxed">
+                                "If I <span class="answer-badge">had</span> enough money, I <span class="answer-badge">would certainly spend</span> my vacation there. If I <span class="answer-badge">went</span> to Mazar, I <span class="answer-badge">would take</span> a tour... If I <span class="answer-badge">were</span> rich, I <span class="answer-badge">would work</span> hard."
+                            </p>
+                        </div>
+
+                        <div>
+                            <h4 class="font-bold text-gray-700 border-l-4 border-blue-500 pl-2 mb-2">Advanced Vocab (Definitions)</h4>
+                            <div class="grid grid-cols-2 gap-x-8 text-sm">
+                                <div class="flex justify-between"><span>Disadvantage</span> <span class="font-persian text-blue-600">ضرر</span></div>
+                                <div class="flex justify-between"><span>Emerge</span> <span class="font-persian text-blue-600">پدیدار شدن</span></div>
+                                <div class="flex justify-between"><span>Conventional</span> <span class="font-persian text-blue-600">مرسوم</span></div>
+                                <div class="flex justify-between"><span>Transmit</span> <span class="font-persian text-blue-600">انتقال دادن</span></div>
+                                <div class="flex justify-between"><span>Visual</span> <span class="font-persian text-blue-600">بصری</span></div>
+                                <div class="flex justify-between"><span>Various</span> <span class="font-persian text-blue-600">مختلف</span></div>
+                            </div>
+                        </div>
+
+                        <div>
+                            <h4 class="font-bold text-gray-700 border-l-4 border-blue-500 pl-2 mb-2">Final Grammar Concepts</h4>
+                            <ul class="grid md:grid-cols-2 gap-4 text-sm bg-gray-50 p-4 rounded">
+                                <li>
+                                    <strong>Active vs Passive:</strong><br>
+                                    Active: Subject does action.<br>
+                                    Passive: Action happens to subject.
+                                </li>
+                                <li>
+                                    <strong>First Conditional:</strong><br>
+                                    If + Present Simple, Will + Verb<br>
+                                    (Real possibility)
+                                </li>
+                                <li>
+                                    <strong>Gerunds:</strong><br>
+                                    Verb + ing acting as a Noun.<br>
+                                    (Swimming is fun)
+                                </li>
+                                <li>
+                                    <strong>Adjective Clause:</strong><br>
+                                    Starts with who/which/that.<br>
+                                    Modifies a noun.
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Footer -->
+            <footer class="mt-12 mb-6 border-t pt-8 text-center text-gray-500">
+                <p class="font-persian font-bold text-gray-700 text-lg mb-2">طراحی و توسعه توسط علی سینا رضایی</p>
+                <p class="text-sm opacity-70">Designed & Developed by Ali Sina Rezai</p>
+                <p class="text-xs mt-4 opacity-50">Based on "English Exercises for Grade Eleventh" by Mohammad Taher "Joya"</p>
+            </footer>
+
+        </main>
+    </div>
+
+</body>
+</html>
